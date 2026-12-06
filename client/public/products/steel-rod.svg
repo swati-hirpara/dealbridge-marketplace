@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E1420"/>
+      <stop offset="1" stop-color="#1A2234"/>
+    </linearGradient>
+    <linearGradient id="rod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8EDF5"/>
+      <stop offset="0.45" stop-color="#7D8BA1"/>
+      <stop offset="1" stop-color="#2D3748"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#F2D479"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#D4AF37" stroke-width="1">
+    <path d="M0 84H640M0 168H640M0 252H640M0 336H640"/>
+    <path d="M128 0V420M256 0V420M384 0V420M512 0V420"/>
+  </g>
+  <g transform="translate(110 95) rotate(-14)">
+    <rect x="0" y="30" width="380" height="28" rx="14" fill="url(#rod)"/>
+    <rect x="16" y="72" width="380" height="28" rx="14" fill="url(#rod)"/>
+    <rect x="32" y="114" width="380" height="28" rx="14" fill="url(#rod)"/>
+    <rect x="48" y="156" width="380" height="28" rx="14" fill="url(#rod)"/>
+    <circle cx="380" cy="44" r="14" fill="#D4AF37" opacity="0.85"/>
+    <circle cx="396" cy="86" r="14" fill="#D4AF37" opacity="0.85"/>
+    <circle cx="412" cy="128" r="14" fill="#D4AF37" opacity="0.85"/>
+    <circle cx="428" cy="170" r="14" fill="#D4AF37" opacity="0.85"/>
+  </g>
+  <rect x="36" y="344" width="176" height="40" rx="20" fill="#0B0F17" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="124" y="369" text-anchor="middle" fill="#F2D479" font-family="sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">FE-550D STEEL</text>
+</svg>

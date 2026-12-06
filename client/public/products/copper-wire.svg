@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16110F"/>
+      <stop offset="1" stop-color="#281C18"/>
+    </linearGradient>
+    <linearGradient id="cu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6AD7B"/>
+      <stop offset="0.5" stop-color="#D97745"/>
+      <stop offset="1" stop-color="#8C3F19"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <circle cx="320" cy="200" r="118" stroke="url(#cu)" stroke-width="22"/>
+  <circle cx="320" cy="200" r="90" stroke="#E59866" stroke-width="12"/>
+  <circle cx="320" cy="200" r="68" stroke="#B85D2F" stroke-width="10"/>
+  <circle cx="320" cy="200" r="46" fill="#0E0B0A" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="36" y="344" width="186" height="40" rx="20" fill="#0B0F17" stroke="#D4AF37" stroke-width="1.5"/>
+  <text x="129" y="369" text-anchor="middle" fill="#F2D479" font-family="sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">99.9% ETP COPPER</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14110B"/>
+      <stop offset="1" stop-color="#241E14"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <polygon points="320,90 465,150 320,210 175,150" fill="#D4A373" stroke="#FAEDCD" stroke-width="1.5"/>
+  <polygon points="175,150 320,210 320,325 175,265" fill="#B07D4F" stroke="#FAEDCD" stroke-width="1.5"/>
+  <polygon points="465,150 320,210 320,325 465,265" fill="#8C5E35" stroke="#FAEDCD" stroke-width="1.5"/>
+  <path d="M245 120L390 180" stroke="#D4AF37" stroke-width="8" opacity="0.85"/>
+  <rect x="36" y="344" width="188" height="40" rx="20" fill="#0B0F17" stroke="#D4AF37" stroke-width="1.5"/>
+  <text x="130" y="369" text-anchor="middle" fill="#F2D479" font-family="sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">5-PLY EXPORT CARTON</text>
+</svg>
